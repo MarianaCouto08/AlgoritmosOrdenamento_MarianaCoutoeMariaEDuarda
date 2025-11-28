@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Algoritmos de Ordenação</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Algoritmos de Ordenação</h1>
+        
+        <div class="input-section">
+            <label for="numberInput">Digite uma sequência de números (separados por vírgula):</label>
+            <input type="text" id="numberInput" placeholder="Ex: 5,3,8,1,9">
+        </div>
+        
+        <div class="buttons">
+            <button id="bubbleSortBtn">Executar Bubble Sort</button>
+            <button id="selectionSortBtn">Executar Selection Sort</button>
+            <button id="insertionSortBtn">Executar Insertion Sort</button>
+            <button id="mergeSortBtn">Executar Merge Sort</button>
+        </div>
+        
+        <div class="results">
+            <div class="result-box">
+                <div class="result-title">Lista Original:</div>
+                <div class="result-content" id="originalList"></div>
+            </div>
+            
+            <div class="result-box">
+                <div class="result-title">Resultado Ordenado:</div>
+                <div class="result-content" id="sortedList"></div>
+            </div>
+        </div>
+        
+        <div class="info">
+            <strong>Instruções:</strong> Digite uma sequência de números separados por vírgula e clique em um dos botões para executar o algoritmo de ordenação correspondente.
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
